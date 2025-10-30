@@ -1,0 +1,12 @@
+{
+  "private": true,
+  "workspaces": [
+    "apps/web"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm run dev --workspace=apps/web\" \"python apps/api/main.py\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.0"
+  }
+}
